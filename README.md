@@ -30,3 +30,10 @@ streamlit run app.py --server.headless false --browser.gatherUsageStats false
 Run `bash repro/run_failures.sh` (Git Bash/WSL) or inspect `data/eval/run_hybrid.csv`:
 - **Zero hallucinations on unanswerable queries:** `refusal_accuracy` = `1.00` (5/5 abstained).
 - **Primary failure mode:** `missing_page_citation` (12/25 rows in `hybrid_rrf`), indicating prompt/citation formatting is the highest-leverage next iteration.
+### Three Worst Failures & Next Fixes
+1. **Missing Page Citations (`missing_page_citation`, 12/25 rows in `hybrid_rrf`: `q01, q03, q04, q06, q07, q09, q12, q14, q15, q16, q19, q20`):** The model answered using retrieved context but omitted the required page citation tag, which dragged down `page_hit_rate` (`0.10`).
+   - *Next fix:* Add a deterministic post-generation citation formatter/regex check that appends `[Page X]` from the top-ranked retrieved chunk metadata, or run a single citation-only retry prompt.
+2. **Low Task Accuracy on Hard Multi-Hop Queries (`0.280` in `hybrid_rrf`, `0.240` in `dense`):** Complex syllabus questions spanning adjacent sections scored poorly under small-context retrieval.
+   - *Next fix:* Increase chunk overlap, tune RRF `k` / top-`k` candidate pool, and add a lightweight cross-encoder reranker before passing context to `qwen2.5:3b`.
+3. **High CPU Warm Latency (`20.634s` p50 in `hybrid_rrf`):** Local 3B inference on CPU-only (`num_gpu: 0`) creates noticeable wait times during interactive demos.
+   - *Next fix:* Cap `num_predict` for concise answers, stream tokens to the Streamlit UI so time-to-first-token feels instant, and cache repeated embeddings/queries.
