@@ -1,0 +1,3 @@
+mode,task_accuracy,answerable_grounded_rate,refusal_accuracy,page_hit_rate,cold_latency_sec,warm_latency_p50_sec,peak_rss_mb
+dense,0.24,0.3,1.0,0.1,5.595,22.924,112.24
+hybrid_rrf,0.28,0.4,1.0,0.1,4.423,20.634,110.31

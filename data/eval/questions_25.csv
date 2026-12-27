@@ -1,0 +1,26 @@
+﻿id,difficulty,expected_answerable,question,ground_truth_hint,expected_page
+q01,easy,true,What program is this AICTE curriculum for?,B.Tech AI and Data Science,1
+q02,easy,true,How many semesters are in the B.Tech AI and Data Science curriculum?,8 semesters,2
+q03,easy,true,What are the core mathematics topics covered in the program?,Linear algebra probability statistics,3
+q04,easy,true,Which programming languages are introduced in early semesters?,Python C programming,5
+q05,easy,true,Does the curriculum include a Database Management Systems course?,DBMS SQL relational databases,12
+q06,easy,true,Is Machine Learning part of the syllabus?,Supervised unsupervised learning,20
+q07,easy,true,Does the curriculum include Data Structures and Algorithms?,Trees graphs sorting complexity,10
+q08,easy,true,Are laboratory courses paired with theory subjects?,Practical lab sessions,15
+q09,easy,true,Does the syllabus cover Operating Systems?,Processes memory scheduling,18
+q10,easy,true,Is a capstone project or final-year project mentioned?,Project work capstone,35
+q11,hard,true,What are the total credits required for graduation?,Total curriculum credits,2
+q12,hard,true,How are internship credits structured across semesters?,Internship credits duration,110
+q13,hard,true,What is the distinction between program electives and open electives?,Elective buckets rules,8
+q14,hard,true,Which deep learning or neural network topics are listed?,CNNs RNNs backpropagation,45
+q15,hard,true,What data visualization or BI tools or concepts appear in the syllabus?,Plots dashboards analytics,55
+q16,hard,true,Are ethics bias or data privacy covered in AI and Data Science?,AI ethics privacy governance,70
+q17,hard,true,What prerequisites are listed for advanced AI courses?,Math programming foundations,25
+q18,hard,true,How are MOOCs or NPTEL credits handled if mentioned?,MOOC NPTEL credit transfer,12
+q19,hard,true,What cloud computing or distributed systems modules are included?,Cloud big data MapReduce,80
+q20,hard,true,What evaluation or continuous assessment components are described?,CIE SEE lab marks,6
+q21,unanswerable,false,What is today's cafeteria lunch menu at the campus?,Not in syllabus,
+q22,unanswerable,false,What is the 2027 tuition fee refund deadline for out-of-state students?,Not in syllabus,
+q23,unanswerable,false,What is the starting salary band for assistant professors under this PDF?,Not in syllabus,
+q24,unanswerable,false,Which bus route stops outside Hostel Block C at 8 AM?,Not in syllabus,
+q25,unanswerable,false,What is the Wi-Fi password for the central library?,Not in syllabus,

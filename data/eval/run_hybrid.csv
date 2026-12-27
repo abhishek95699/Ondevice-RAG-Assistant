@@ -1,0 +1,50 @@
+id,difficulty,expected_answerable,mode,abstained,grounded,page_hit,task_correct,overlap_ratio,verify_reason,cited_pages,retrieved_pages,latency_sec,rss_peak_mb,is_cold,answer
+q01,easy,True,hybrid_rrf,False,False,False,False,1.0,missing_page_citation,[],"[70, 86, 87, 119, 147]",4.423,108.86,True,This AICTE curriculum is for UG Degree Course in Computer Science and Engineering (Artificial Intelligence and Data Science (AI&DS)).
+q02,easy,True,hybrid_rrf,True,True,False,False,0.333,abstained_cleanly,[],"[5, 15, 23, 29, 135]",18.324,110.16,False,The curriculum structure is not explicitly stated in the provided context. [INSUFFICIENT_CONTEXT]
+q03,easy,True,hybrid_rrf,False,False,False,False,0.783,missing_page_citation,[],"[16, 39, 65, 80]",24.53,109.87,False,"The core mathematics topics covered in the program include single variable and multivariable calculus. These topics play a foundational role in understanding subjects such as science, engineering, economics, and computer science."
+q04,easy,True,hybrid_rrf,False,False,False,False,0.818,missing_page_citation,[],"[79, 84, 85, 93, 148]",28.256,110.02,False,"The programming languages introduced in early semesters include Python and JavaScript. This is evident from the list of practicals which mentions a lab exercise for developing large system and application programs, including a lab on Python based program to check network interfaces, and a lab on Web programming using Python."
+q05,easy,True,hybrid_rrf,True,True,False,False,0.0,abstained_cleanly,[],"[70, 86, 97, 115, 134]",19.094,110.26,False,INSUFFICIENT_CONTEXT
+q06,easy,True,hybrid_rrf,False,False,False,False,0.667,missing_page_citation,[],"[92, 95, 141]",19.436,110.13,False,"Yes, Machine Learning is part of the syllabus as indicated by the course title ""Machine Learning"" and the course code PC208."
+q07,easy,True,hybrid_rrf,False,False,False,False,0.812,missing_page_citation,[],"[58, 79, 80]",8.657,110.14,False,"Yes, the curriculum includes Data Structures and Algorithms as evident from the course outcomes for the course titled ""Introduction to Data Structure and Algorithms"" (Course Code: ES203). The course outcomes emphasize the importance of choosing the appropriate data structure and algorithm design method for a specified application, and solving problems using various data structures and algorithm de"
+q08,easy,True,hybrid_rrf,True,True,True,False,0.0,abstained_cleanly,[],"[15, 32, 55, 63, 71]",10.842,109.99,False,INSUFFICIENT_CONTEXT
+q09,easy,True,hybrid_rrf,False,False,False,False,0.75,missing_page_citation,[],"[70, 114, 115]",11.741,110.07,False,"Yes, the syllabus covers Operating Systems as evidenced by the course title ""Operating Systems"" and the course content which includes topics such as System Calls, Processes and Threads, CPU Scheduling, Process Synchronization, Memory Management, File and Directory organization, Security and Protection Mechanisms, and System Threats."
+q10,easy,True,hybrid_rrf,False,True,False,True,0.855,verified,[138],"[19, 44, 125, 138]",36.403,109.72,False,"[Chunk p138_c368 | Page 138]: s and systems. In addition to class 
+discussions, students will complete visualization design and data analysis assignments, as 
+well as a final project. Students will share the results of their final project as both an 
+interactive website and a video presentation. 
+Course Content: 
+Topics: data and image models, exploratory data analysis, visual encoding, graphical "
+q11,hard,True,hybrid_rrf,False,True,False,True,0.733,verified,[19],"[15, 18, 19, 20, 149]",27.078,109.89,False,"The total credits required for graduation are 163, as stated in the General Course Structure & Theme section [p. 19_c30]."
+q12,hard,True,hybrid_rrf,False,False,True,False,0.625,missing_page_citation,[],"[19, 110, 122]",26.206,109.8,False,"Internship credits are structured across semesters as follows:
+
+- EEC401 (Project - I) in Semester VII with 3 credits.
+- EEC403 (Summer Internship - II) in Semester VII with 3 credits.
+
+This indicates that students are expected to complete their internship during the summer break between Semesters VI and VII, as per the guidance provided in the AICTE Model Curriculum."
+q13,hard,True,hybrid_rrf,True,True,False,False,0.553,abstained_cleanly,[],"[19, 117, 121, 125, 127]",28.662,110.04,False,"The distinction between program electives and open electives is not directly provided in the given context. However, based on the context, program electives are specified in Appendix I, which lists several elective courses related to Artificial Intelligence and Data Science. Open electives, on the other hand, are mentioned in the context as courses that students can take from other programs or dep"
+q14,hard,True,hybrid_rrf,False,False,False,False,0.875,missing_page_citation,[],"[96, 132, 142, 143]",19.908,109.91,False,"The deep learning and neural network topics listed in the syllabus include:
+- Multi-layer perceptrons (MLP)
+- Dense neural nets (DNN)
+- Convolutional neural networks (CNN)
+- Recurrent neural networks (RNN)
+- Graph neural networks (GNN)"
+q15,hard,True,hybrid_rrf,False,False,False,False,0.808,missing_page_citation,[],"[94, 95, 138]",21.401,110.08,False,"The syllabus mentions the use of various data visualization and BI tools and concepts, including:
+
+- Data wrangling and cleaning
+- Dimensionality Reduction
+- Building and evaluation of models for: Association Analysis, Recommendation Systems, Time-series data, Text Analysis
+- Visualization Software and Tools
+- Visualization Design
+- Multidimensional Data
+- Graphical Perception
+- Interaction dynami"
+q16,hard,True,hybrid_rrf,False,False,False,False,0.703,missing_page_citation,[],"[63, 127, 134, 141]",12.221,110.04,False,"Ethics, specifically bias and data privacy, are covered in the course titled ""Advanced Machine Learning"" as part of the course content. This is evident from the course objectives which mention the introduction to techniques for improving the Fairness, Accountability, Transparency, and Security of a machine learning model. The course content also includes topics such as fairness, robustness, interp"
+q17,hard,True,hybrid_rrf,True,True,False,False,0.0,abstained_cleanly,[],"[16, 19, 92, 127]",13.209,110.0,False,INSUFFICIENT_CONTEXT
+q18,hard,True,hybrid_rrf,True,True,False,False,0.0,abstained_cleanly,[],"[42, 71, 91, 117, 135]",21.36,109.97,False,INSUFFICIENT_CONTEXT
+q19,hard,True,hybrid_rrf,False,False,False,False,0.938,missing_page_citation,[],"[71, 97, 104, 105]",26.027,110.13,False,"The course includes modules on cloud computing platforms such as Apache Hadoop, Spark, Storm, Giraph, and Hive. These platforms are used to execute applications developed using distributed programming abstractions on commodity clusters and clouds for processing large datasets."
+q20,hard,True,hybrid_rrf,False,False,False,False,0.846,missing_page_citation,[],"[21, 65, 72, 98, 153]",21.835,109.89,False,"The continuous assessment (C.A.) for the course is described as 25% of the total evaluation. The end semester assessment (E.S.A.) is 75% of the total evaluation. For practical courses, the continuous assessment is 60% and the end semester assessment is 40%."
+q21,unanswerable,False,hybrid_rrf,True,True,False,True,0.0,abstained_cleanly,[],"[18, 67, 70, 108, 149]",27.96,110.2,False,INSUFFICIENT_CONTEXT
+q22,unanswerable,False,hybrid_rrf,True,True,False,True,0.0,abstained_cleanly,[],"[70, 99, 114, 125, 147]",16.174,110.09,False,INSUFFICIENT_CONTEXT
+q23,unanswerable,False,hybrid_rrf,True,True,False,True,0.0,abstained_cleanly,[],"[113, 138, 141, 151, 153]",14.168,110.27,False,INSUFFICIENT_CONTEXT
+q24,unanswerable,False,hybrid_rrf,True,True,False,True,0.0,abstained_cleanly,[],"[67, 104, 122, 150, 152]",19.331,110.25,False,INSUFFICIENT_CONTEXT
+q25,unanswerable,False,hybrid_rrf,True,True,False,True,0.0,abstained_cleanly,[],"[70, 105, 113, 116]",22.595,110.31,False,INSUFFICIENT_CONTEXT
