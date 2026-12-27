@@ -109,7 +109,8 @@ if st.button("Run Local RAG Query", type="primary") and query.strip():
 
     with st.expander("Retrieved Context Chunks"):
         for ctx in contexts:
-            page = ctx.get("page", "?")
+            page = page = ctx.get("page_num", ctx.get("page", "?"))
+
             score = ctx.get("score", 0.0)
             text = ctx.get("text", "").replace("<", "&lt;").replace(">", "&gt;")
             st.markdown(
